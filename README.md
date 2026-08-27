@@ -373,8 +373,7 @@ Basic Rule-Based Chatbot
 NLTK Rule-Based Chatbot
     ↓
 Machine Learning
-    ↓
-Intent Classification
+
 ```
 
 ---
