@@ -1,0 +1,39 @@
+🤖 Python Chatbot
+
+A beginner-friendly chatbot project demonstrating NLP text preprocessing, rule-based chatbot, NLTK regex chatbot, and machine-learning concepts.
+🚀 Setup and Run
+1. Clone the repository
+git clone <your-repository-url>
+cd <your-repository-folder>
+
+2. Create a virtual environment
+
+Windows:
+python -m venv env
+env\Scripts\activate
+
+Linux / macOS:
+python3 -m venv .venv
+source .venv/bin/activate
+
+3. Install dependencies
+
+python -m pip install -r requirements.txt
+
+4. Download NLTK resources
+
+Open Python/VScode terminal:
+
+python
+
+Then run:
+import nltk
+
+nltk.download("punkt")
+nltk.download("punkt_tab")
+nltk.download("wordnet")
+nltk.download("stopwords")
+
+5. Run the chatbot
+
+python chatbot.py
